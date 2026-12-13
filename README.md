@@ -6,6 +6,17 @@ A Nigerian car dealership site built around transparent naira pricing, full spec
 
 **Live:** https://dealership-omega.vercel.app
 
+## Screenshots
+
+### Homepage
+![Homepage](./assets/screenshots/homepage.png)
+
+### Vehicle listing
+![Vehicle listing](./assets/screenshots/vehicle.png)
+
+### Mobile view
+![Mobile view](./assets/screenshots/mobile.png)
+
 ## The problem
 
 Most dealership listings in Lagos make the buyer do unnecessary work. The price is hidden behind a phone call, the specification is a paragraph of adjectives, and the only way to ask a question is to submit a form and wait.
